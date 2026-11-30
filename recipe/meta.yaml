@@ -1,4 +1,4 @@
-{% set version = "2026.11.23.00" %}
+{% set version = "2026.11.30.00" %}
 {% set jemalloc_enabled = folly_build_ext is not undefined and folly_build_ext == "jemalloc" %}
 {% set build_ext = "_jemalloc" if jemalloc_enabled else ""  %}
 
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/facebook/folly/archive/v{{ version }}.tar.gz
-  sha256: 44946e05dbeb6cf1d74ff590c76586e87de54fdf7e045388341b5755af8edb0b
+  sha256: 38b3f75741595be23eb136e88bd888ada29efa860c94927e1b3d43514b9706f3
 
 
 build:
